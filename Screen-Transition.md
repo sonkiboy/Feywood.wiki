@@ -1,4 +1,4 @@
-The **Screen Transition** component in Prefabs handles transition effects on screen. Actual effect is handled by the attached "Screen Transition" Script; which exposes the following variables;
+The **Screen Transition** component in Prefabs handles transition effects on screen. Actual effect is handled by the "Screen Transition" Script attached to the root object of the prefab; which exposes the following variables;
 
 ![](https://i.imgur.com/jyC0iUC.png)
 - **Material:** The screen transition material.
