@@ -11,15 +11,15 @@ The next three values affect properties within the material.
 
 Note that the above values are only applied to the material when `In()` and `Out()` are first called, and not during the transition's run. If requested I can make this not the case.
 
-The next two values affect _fade in_; when the scene is initially loaded, as well as when `In()` is manually called, it takes these parameters into account. The `In()` function transitions from the Material's set color (default black) into the scene.
+The next two values affect _fade in_; when the scene is initially loaded, as well as when `In()` is manually called, it takes these parameters into account. The `In()` method transitions from the Material's set color (default black) into the scene.
 - **Fade In Duration:** Float. The length of the transition in seconds.
 - **Fade In Style:** Enum. Chooses the style of the transition. Note that because the transition is technically playing in inverse, things such as `up_down` will play in the opposite direction of what it seems.
 
-The next two values affect _fade out_; when `Out()` is manually called, it takes these parameters into account. The `Out` function transitions from the scene into the Material's set color (default black).
+The next two values affect _fade out_; when `Out()` is manually called, it takes these parameters into account. The `Out` method transitions from the scene into the Material's set color (default black).
 - **Fade Out Duration:** Float. The length of the transition in seconds.
 - **Fade Out Style:** Enum. Chooses the style of the transition.
 
-Both the `In()` and `Out()` functions can take a parameter called `complete`, which asks for an Action, aka [Lambda Function](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions), as for what to do once the transition is completely finished. For example, the `SceneChange` script does the following:
+Both the `In()` and `Out()` methods can take a parameter called `complete`, which asks for an Action, aka [Lambda Expressions](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-expressions), as for what to do once the transition is completely finished. For example, the `SceneChange` script does the following:
 
 ![](https://i.imgur.com/jU8226C.png)
 
