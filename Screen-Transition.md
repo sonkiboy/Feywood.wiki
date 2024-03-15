@@ -3,9 +3,13 @@ The **Screen Transition** component in Prefabs handles transition effects on scr
 ![](https://i.imgur.com/jyC0iUC.png)
 - **Material:** The screen transition material.
   - Note that on scene load, a unique material instance is created off of this parameter.
+
+The next three values affect properties within the material.
 - **Smoothing:** Affects how soft the transition is, with lower numbers creating a more abrupt edge and higher numbers giving more of a fade.
 - **Color:** Affects the color that the transition fades into or out of.
 - **Transition Img:** Affects the transition image. This is only relevant for the `Image` and `Image_Reverse` styles.
+
+Note that the above values are only applied to the material when `In()` and `Out()` are first called, and not during the transition's run. If requested I can make this not the case.
 
 The next two values affect _fade in_; when the scene is initially loaded, as well as when `In()` is manually called, it takes these parameters into account. The `In()` function transitions from the Material's set color (default black) into the scene.
 - **Fade In Duration:** Float. The length of the transition in seconds.
